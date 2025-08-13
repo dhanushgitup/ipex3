@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Order Confirmation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 20px rgba(0,0,0,0.1);
+            text-align: center;
+            max-width: 350px;
+        }
+        .icon {
+            background: linear-gradient(135deg, #ff8800, #ff6600);
+            color: white;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 30px;
+            margin: 0 auto 15px;
+            position: relative;
+        }
+        .dots {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            background: transparent;
+            pointer-events: none;
+        }
+        h2 {
+            margin: 10px 0;
+            color: #333;
+        }
+        p {
+            color: #777;
+            font-size: 14px;
+        }
+        .buttons {
+            margin-top: 20px;
+            display: flex;
+            gap: 10px;
+            justify-content: center;
+        }
+        .btn {
+            padding: 8px 16px;
+            border-radius: 5px;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-outline {
+            background: white;
+            border: 1px solid #ccc;
+            color: #333;
+        }
+        .btn-primary {
+            background: #ff6600;
+            color: white;
+        }
+        .btn-primary:hover {
+            background: #e65c00;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="icon">✔</div>
+        <h2>Thank you for ordering!</h2>
+        <p>Your order has been placed successfully. You will receive a confirmation shortly.</p>
+        <div class="buttons">
+            <a href="view-order.html" class="btn btn-outline">View Order</a>
+            <a href="home.html" class="btn btn-primary">Continue Shopping</a>
+        </div>
+    </div>
+
+</body>
+</html>
